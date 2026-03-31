@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo App</title>
+    <!-- fontawesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="card">
+        <h1 class="card-title">Todo App</h1>
+
+        <div class="card-body">
+          <form class="todo-form">
+            <input
+              type="text"
+              id="inputTodo"
+              placeholder="Enter a task here"
+              required
+            />
+            <button class="btn" id="addTodoButton" type="submit">
+              Add task
+            </button>
+          </form>
+
+          <p id="message"></p>
+
+          <ul id="lists"></ul>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="main.js"></script>
+  </body>
+</html>

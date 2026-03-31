@@ -1,0 +1,10 @@
+// steps:
+
+    // 1. create the html structure
+    // 2. style html elements
+    // 3. find all the html elements and add listeners
+    // 4. add todo
+    // 5. showMessage
+    // 6. adding todos in localstorage
+    // 7. delete todo
+    // 8. read todo/ load todo
